@@ -1449,9 +1449,9 @@
     "obs_unit": "C"
   },
   "2026-12-13": {
-    "obs": 14,
+    "obs": 20,
     "obs_src": "nws-asos",
-    "obs_time": "01:54 PDT",
+    "obs_time": "22:34 PDT",
     "obs_unit": "C"
   }
 }
