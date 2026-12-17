@@ -1461,9 +1461,9 @@
     "obs_unit": "C"
   },
   "2026-12-15": {
-    "obs": 19.4,
+    "obs": 17,
     "obs_src": "nws-asos",
-    "obs_time": "12:39 PDT",
+    "obs_time": "15:16 PDT",
     "obs_unit": "C"
   },
   "2026-12-16": {
@@ -1473,9 +1473,9 @@
     "obs_unit": "C"
   },
   "2026-12-17": {
-    "obs": 23,
+    "obs": 24,
     "obs_src": "nws-asos",
-    "obs_time": "12:39 PDT",
+    "obs_time": "15:16 PDT",
     "obs_unit": "C"
   }
 }
