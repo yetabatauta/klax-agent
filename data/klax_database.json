@@ -1555,5 +1555,11 @@
     "obs_src": "nws-asos",
     "obs_time": "14:15 PDT",
     "obs_unit": "C"
+  },
+  "2026-12-31": {
+    "obs": 18.3,
+    "obs_src": "nws-asos",
+    "obs_time": "13:59 PDT",
+    "obs_unit": "C"
   }
 }
